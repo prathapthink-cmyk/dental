@@ -18,9 +18,9 @@ export default function About() {
           <div className="relative">
             <img
               src={aboutImage}
-              alt="Modern dental treatment room with a green dental chair, overhead light and digital x-ray monitor"
-              width={1152}
-              height={864}
+              alt="Dr. Dhinakaran treating a patient at Dhinakaran Dental Clinic with modern equipment and dental x-ray"
+              width={1600}
+              height={1200}
               loading="lazy"
               decoding="async"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-lift"
