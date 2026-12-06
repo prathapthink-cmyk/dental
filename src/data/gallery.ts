@@ -1,22 +1,45 @@
-import reception from '../assets/images/gallery-reception.webp'
-import room from '../assets/images/gallery-treatment-room.webp'
-import equipment from '../assets/images/gallery-equipment.webp'
-import interior from '../assets/images/gallery-interior.webp'
-import consultation from '../assets/images/gallery-consultation.webp'
-import technology from '../assets/images/gallery-technology.webp'
+import gallery1 from '../assets/images/gallery-1.webp'
+import gallery2 from '../assets/images/gallery-2.webp'
+import gallery3 from '../assets/images/gallery-3.webp'
+import gallery4 from '../assets/images/gallery-4.webp'
+import gallery5 from '../assets/images/gallery-5.webp'
+import gallery6 from '../assets/images/gallery-6.webp'
 
 export interface GalleryItem {
   id: string
-  caption: string
   image: string
   alt: string
 }
 
 export const galleryItems: GalleryItem[] = [
-  { id: 'reception', caption: 'Reception Area', image: reception, alt: 'Bright and welcoming dental clinic reception area with a front desk and seating' },
-  { id: 'room', caption: 'Treatment Room', image: room, alt: 'Modern dental treatment room with a green dental chair and overhead light' },
-  { id: 'equipment', caption: 'Dental Equipment', image: equipment, alt: 'Sterilised dental instruments neatly arranged on a clean tray' },
-  { id: 'interior', caption: 'Clinic Interior', image: interior, alt: 'Calm clinic interior with warm wood, plants and soft natural light' },
-  { id: 'consultation', caption: 'Dentist Consultation', image: consultation, alt: 'Dentist discussing a treatment plan with a patient during a consultation' },
-  { id: 'technology', caption: 'Modern Dental Technology', image: technology, alt: 'Digital dental x-ray displayed on a monitor in the clinic' },
+  {
+    id: 'gallery-1',
+    image: gallery1,
+    alt: 'Treatment room at Dhinakaran Dental Clinic with dental chair and equipment',
+  },
+  {
+    id: 'gallery-2',
+    image: gallery2,
+    alt: 'Dentist examining a patient at Dhinakaran Dental Clinic',
+  },
+  {
+    id: 'gallery-3',
+    image: gallery3,
+    alt: 'Modern dental chair and overhead light in the clinic treatment room',
+  },
+  {
+    id: 'gallery-4',
+    image: gallery4,
+    alt: 'Dental procedure with dentist and assistant at Dhinakaran Dental Clinic',
+  },
+  {
+    id: 'gallery-5',
+    image: gallery5,
+    alt: 'Awards and recognition wall at Dhinakaran Dental Clinic',
+  },
+  {
+    id: 'gallery-6',
+    image: gallery6,
+    alt: 'Clinic wall with certificates, awards and before-after dental work display',
+  },
 ]

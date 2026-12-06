@@ -22,9 +22,6 @@ function GalleryCard({ item }: { item: GalleryItem }) {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className="aspect-[4/3] w-full object-cover"
       />
-      <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-primary-dark/80 via-primary-dark/30 to-transparent px-4 pt-10 pb-3.5 text-sm font-semibold text-white">
-        {item.caption}
-      </figcaption>
     </motion.figure>
   )
 }
@@ -42,7 +39,7 @@ export default function Gallery() {
         <Carousel
           className="mt-10 lg:hidden"
           label="Clinic gallery carousel"
-          slideLabels={galleryItems.map((g) => g.caption)}
+          slideLabels={galleryItems.map((_, i) => `Photo ${i + 1}`)}
         >
           {galleryItems.map((g) => (
             <GalleryCard key={g.id} item={g} />

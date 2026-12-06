@@ -1,6 +1,5 @@
-import doctor1 from '../assets/images/doctor-1.webp'
 import doctor2 from '../assets/images/doctor-2.webp'
-import doctor3 from '../assets/images/doctor-3.webp'
+import doctorDhinakaran from '../assets/images/doctor-dhinakaran.webp'
 
 export interface Doctor {
   id: string
@@ -13,17 +12,18 @@ export interface Doctor {
   imageAlt: string
 }
 
-/** Sample doctor profiles - replace with the real team. */
+/** Doctor profiles — edit this list to update the Doctors section. */
 export const doctors: Doctor[] = [
   {
-    id: 'priya-sharma',
-    name: 'Dr. Priya Sharma',
-    qualification: 'BDS, MDS (Conservative Dentistry)',
-    specialization: 'Cosmetic & Restorative Dentist',
-    description: 'Focuses on natural-looking restorations, whitening and complete smile makeovers.',
-    experience: '12+ years',
-    image: doctor1,
-    imageAlt: 'Dr. Priya Sharma, cosmetic and restorative dentist, smiling in a white coat',
+    id: 'dhinakaran',
+    name: 'Dr. Dhinakaran',
+    qualification: 'BDS, MDS',
+    specialization: 'Dental & Orthodontic Specialist',
+    description:
+      'Provides complete family dental care and orthodontic treatment with a gentle, patient-focused approach.',
+    experience: 'Experienced',
+    image: doctorDhinakaran,
+    imageAlt: 'Dr. Dhinakaran performing a dental procedure at Dhinakaran Dental Clinic',
   },
   {
     id: 'arjun-mehta',
@@ -34,15 +34,5 @@ export const doctors: Doctor[] = [
     experience: '15+ years',
     image: doctor2,
     imageAlt: 'Dr. Arjun Mehta, endodontist and implant specialist, in clinic attire',
-  },
-  {
-    id: 'sneha-iyer',
-    name: 'Dr. Sneha Iyer',
-    qualification: 'BDS, MDS (Pedodontics)',
-    specialization: 'Pediatric & Orthodontic Dentist',
-    description: 'Gentle care for children, plus braces and clear aligners for teens and adults.',
-    experience: '9+ years',
-    image: doctor3,
-    imageAlt: 'Dr. Sneha Iyer, pediatric dentist and orthodontist, smiling warmly',
   },
 ]
